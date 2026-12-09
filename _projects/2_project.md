@@ -2,7 +2,6 @@
 layout: page
 title: Medical Insurance Cost Predictor
 description: Two-stage routing pipeline with a Streamlit interface
-img: assets/img/insurance.jpg
 importance: 2
 category: featured
 github: https://github.com/yinruide/Insurance-Cost-Predictor

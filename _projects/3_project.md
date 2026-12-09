@@ -2,7 +2,6 @@
 layout: page
 title: Click-Through Rate Prediction
 description: End-to-end CTR pipeline on the 4M-row Avazu dataset
-img: assets/img/ctr.jpg
 importance: 3
 category: earlier
 github: https://github.com/yinruide/Click-Through-Rate-Prediction

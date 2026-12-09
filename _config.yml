@@ -9,17 +9,16 @@ last_name: Yin
 
 email: ry2406@nyu.edu
 description: >
-  Data Science & Mathematics @ NYU. Reinforcement learning for autonomous driving,
-  reliability representation in LLM agent feedback loops, and the parts of machine 
-  learning that matter after the benchmark.
-
+  Ruide Yin, B.A. Data Science & Mathematics at New York University. Research on
+  reinforcement-learning motion planning for autonomous driving and verifier feedback
+  in LLM self-correction.
 
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with
-  <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+  Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and
+  <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a>.
+  Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 
-keywords: ruide yin, michael yin, nyu, data science, machine learning, reinforcement learning, llm agents, autonomous driving, interpretability
+keywords: ruide yin, michael yin, nyu, data science, machine learning, reinforcement learning, motion planning, autonomous driving, llm agents, llm self-correction
 
 url: https://ruideyin.me
 baseurl: ""
@@ -233,13 +232,10 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - LICENSE
-  - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
-  - readme_preview/
   - gems/
   - migrations/
   - vendor
@@ -412,7 +408,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.
@@ -685,10 +681,6 @@ third_party_libraries:
 # -----------------------------------------------------------------------------
 # Get external JSON data
 # -----------------------------------------------------------------------------
-
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
 
 jsonresume:
   - basics
