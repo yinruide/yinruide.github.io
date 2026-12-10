@@ -15,4 +15,5 @@ _styles: >
 
 <a class="cv-download" href="{{ cv_pdf }}" download="Ruide_Yin_CV.pdf"><i class="fa-solid fa-file-pdf"></i>&nbsp; Download PDF</a>
 
-<iframe class="cv-pdf" src="{{ cv_pdf }}" title="Ruide Yin CV (PDF)"></iframe>
+{% comment %} view=FitH fits the page to the frame width; navpanes=0 hides the viewer's thumbnail sidebar {% endcomment %}
+<iframe class="cv-pdf" src="{{ cv_pdf }}#view=FitH&amp;navpanes=0" title="Ruide Yin CV (PDF)"></iframe>
