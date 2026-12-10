@@ -28,3 +28,5 @@ bundle exec jekyll serve   # http://localhost:4000/
 Layouts, includes and styles come from the pinned al-folio gems in the `Gemfile`; see [`docs/`](docs/) for the upstream al-folio documentation.
 
 One gem file is overridden locally: [`assets/css/main.scss`](assets/css/main.scss) is the `al_folio_core` 1.0.15 file plus a final `@use "custom";` that loads `_sass/_custom.scss`. The override is recorded in [`.al-folio-overrides.yml`](.al-folio-overrides.yml); after bumping `al_folio_core`, run `bundle exec al-folio upgrade overrides audit` and re-apply the one-line addition if the upstream file changed.
+
+[`_includes/hook/bib.liquid`](_includes/hook/bib.liquid) is not an override: `al_folio_core`'s publication layout includes it when present. It drops the stand-alone year line from entries without a venue, since the page already groups entries by year.

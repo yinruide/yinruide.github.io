@@ -1,0 +1,14 @@
+{%- comment -%}
+  Site hook, not a gem override: al_folio_core's _layouts/bib.liquid includes
+  _includes/hook/bib.liquid (when it exists) after it builds the venue
+  (`entrytype`) and the year, just before it prints the periodical line.
+
+  The publications page already groups entries under year headings, so when an
+  entry has no venue (unpublished manuscripts) drop the year instead of
+  printing it on a line of its own. Entries with a venue keep "Venue, Year".
+{%- endcomment -%}
+{%- assign hook_venue_text = entrytype | strip_html | strip -%}
+{%- if hook_venue_text == '' -%}
+  {%- assign entrymonth = '' -%}
+  {%- assign entryyear = '' -%}
+{%- endif -%}

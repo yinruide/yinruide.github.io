@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Publications and manuscripts in reverse chronological order. * denotes equal contribution.
+description: Publications and manuscripts in reverse chronological order. * Equal contribution. † Corresponding author.
 nav: true
 nav_order: 2
 ---

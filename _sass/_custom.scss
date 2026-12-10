@@ -31,3 +31,9 @@ footer.fixed-bottom {
     }
   }
 }
+
+// Publications: the second periodical line is the entry's note (its status,
+// e.g. "Manuscript in preparation" or "Under review at ..."); set it in italics.
+.publications ol.bibliography li .periodical + .periodical {
+  font-style: italic;
+}
