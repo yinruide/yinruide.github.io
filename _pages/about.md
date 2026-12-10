@@ -29,6 +29,6 @@ I've also worked on applied machine learning in industry: survival-analysis fore
 
 ## Contact
 
-Email: ry2406@nyu.edu · ruideyin147@gmail.com · ruideyin@126.com
+Email: ry2406@nyu.edu · ruideyin147@gmail.com
 
 [LinkedIn](https://www.linkedin.com/in/ruideyin) · [GitHub](https://github.com/yinruide)
