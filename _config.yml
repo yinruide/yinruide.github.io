@@ -75,7 +75,7 @@ al_folio:
     cv:
       enabled: true
     distill:
-      enabled: true
+      enabled: false # no distill posts; keeps the vendored distill runtime out of _site
   compat:
     bootstrap:
       enabled: false
@@ -236,6 +236,9 @@ exclude:
   - package-lock.json
   - purgecss.config.js
   - README.md
+  - requirements.txt
+  - test/
+  - assets/rendercv/
   - gems/
   - migrations/
   - vendor
