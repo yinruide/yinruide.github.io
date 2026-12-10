@@ -1,17 +1,15 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: B.A. Data Science & Mathematics, <a href='https://cds.nyu.edu/'>New York University</a>
 
 profile:
   align: right
+  image: prof_pic.jpg
   image_circular: false
-  more_info: >
-    <p>New York, NY</p>
-    <p>ry2406@nyu.edu</p>
 
-selected_papers: true
+selected_papers: false
 social: true
 
 announcements:
@@ -31,4 +29,6 @@ I've also worked on applied machine learning in industry: survival-analysis fore
 
 ## Contact
 
-ry2406@nyu.edu · ruideyin147@gmail.com
+Email: ry2406@nyu.edu · ruideyin147@gmail.com · ruideyin@126.com
+
+[LinkedIn](https://www.linkedin.com/in/ruideyin) · [GitHub](https://github.com/yinruide)

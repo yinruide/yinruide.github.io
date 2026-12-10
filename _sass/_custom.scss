@@ -1,0 +1,33 @@
+/*******************************************************************************
+ * Site-specific styles for ruideyin.me, loaded last by assets/css/main.scss.
+ ******************************************************************************/
+
+// Whole name in bold. The gem bolds only the first name: the navbar brand
+// (shown on every page except About) is otherwise font-weight-lighter, and the
+// About page title is light.
+.navbar-brand.title {
+  font-weight: 700;
+}
+
+.post-header .post-title:has(.font-weight-bold) {
+  font-weight: 700;
+}
+
+// Footer follows the light/dark theme instead of the gem's inverted bar
+// (dark in light mode, light grey in dark mode).
+footer.fixed-bottom {
+  background-color: var(--global-bg-color);
+  border-top: 1px solid var(--global-divider-color);
+
+  .container {
+    color: var(--global-text-color-light);
+  }
+
+  a {
+    color: var(--global-text-color);
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+}
