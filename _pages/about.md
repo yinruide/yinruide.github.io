@@ -23,7 +23,7 @@ latest_posts:
 
 I'm a senior at NYU studying Data Science and Mathematics, with a minor in Media, Culture, and Communication.
 
-I'm interested in making learned decision-making more reliable by explicitly modeling the structure decisions depend on: the scene layout of a road work zone, the future risk of candidate trajectories, and how trustworthy a verifier's feedback is. My research spans reinforcement-learning motion planning for autonomous driving and verifier feedback in LLM self-correction.
+I'm interested in how learning systems should make decisions when the signals they rely on are imperfect: a verifier's verdict, a predicted risk, a validation metric. I study how the reliability of such signals can be represented explicitly, so that a planner or an agent can rely on them when they are trustworthy and discount them when they are not. My research spans reinforcement-learning motion planning for autonomous driving and verifier feedback in LLM self-correction.
 
 I've also worked on applied machine learning in industry: survival-analysis forecasting and production ETL at Shopee, and AI-feature analytics for merchant products at ByteDance.
 
